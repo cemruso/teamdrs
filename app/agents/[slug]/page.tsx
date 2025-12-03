@@ -68,14 +68,12 @@ export default function Agent({ params }) {
         )}
       </div>
       <div className="flex justify-between items-center mt-2 mb-8 text-sm">
-        <p className="text-sm text-neutral-600 dark:text-neutral-400">
+        <p className="text-sm text-muted-foreground">
           {agent.shortDescription}
         </p>
       </div>
-      <article className="prose">
-        <p className="text-base leading-relaxed mb-6">
-          {agent.fullDescription}
-        </p>
+      <article>
+        <p className=" leading-relaxed mb-6">{agent.fullDescription}</p>
         <h2 className="font-semibold text-xl mb-4 tracking-tight">
           Key Features
         </h2>
@@ -91,4 +89,3 @@ export default function Agent({ params }) {
     </section>
   );
 }
-

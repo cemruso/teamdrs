@@ -7,7 +7,7 @@ export default function Page() {
       <div className="flex items-center gap-2 mb-8">
         <Logo className="w-5 h-5" />
         <h1 className="text-2xl font-semibold tracking-tighter">
-          Untethered AI Labs
+          Untethered Labs
         </h1>
       </div>
       <p className="mb-4 text-muted-foreground">
