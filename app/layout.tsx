@@ -14,10 +14,12 @@ export const metadata: Metadata = {
     default: "Untethered AI Labs",
     template: "%s | Untethered AI Labs",
   },
-  description: "We build disruptive AI solutions that are not tethered to the status quo.",
+  description:
+    "We build disruptive AI solutions that are not tethered to the status quo.",
   openGraph: {
     title: "Untethered AI Labs",
-    description: "We build disruptive AI solutions that are not tethered to the status quo.",
+    description:
+      "We build disruptive AI solutions that are not tethered to the status quo.",
     url: baseUrl,
     siteName: "Untethered AI Labs",
     locale: "en_US",
@@ -53,8 +55,8 @@ export default function RootLayout({
       )}
     >
       <body className="antialiased max-w-xl mx-4 mt-8 lg:mx-auto">
-        <main className="flex-auto min-w-0 mt-6 flex flex-col px-2 md:px-0">
-          <Navbar />
+        <main className="flex-auto min-w-0 mt-6 flex flex-col px-2 md:px-0 pt-8  lg:pt-32">
+          {/* <Navbar /> */}
           {children}
           <Footer />
           <Analytics />

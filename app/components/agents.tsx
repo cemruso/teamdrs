@@ -5,6 +5,7 @@ import {
   HoverCardTrigger,
 } from "app/components/ui/hover-card";
 import Image from "next/image";
+import Link from "next/link";
 
 export function Agents() {
   return (
@@ -12,7 +13,10 @@ export function Agents() {
       {agents.map((agent) => (
         <HoverCard key={agent.slug} openDelay={200}>
           <HoverCardTrigger asChild>
-            <div className="flex flex-col space-y-1 mb-4 cursor-default group">
+            <Link
+              href={`/agents/${agent.slug}`}
+              className="flex flex-col space-y-1 mb-4 cursor-pointer group"
+            >
               <div className="w-full flex flex-col md:flex-row space-x-0 md:space-x-2">
                 <div className="flex items-center gap-5 text-foreground w-[124px] tabular-nums font-medium shrink-0 transition-colors">
                   <Image
@@ -35,7 +39,7 @@ export function Agents() {
                   )}
                 </div>
               </div>
-            </div>
+            </Link>
           </HoverCardTrigger>
           <HoverCardContent
             className="w-80"

@@ -27,6 +27,7 @@
     "tailwind-animate": "^0.2.10",
     "tailwind-merge": "^3.4.0",
     "tailwindcss": "4.0.0-alpha.13",
+    "tailwindcss-animate": "^1.0.7",
     "typescript": "5.3.3"
   }
 }
