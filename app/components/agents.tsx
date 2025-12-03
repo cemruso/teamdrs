@@ -14,7 +14,7 @@ export function Agents() {
           <HoverCardTrigger asChild>
             <div className="flex flex-col space-y-1 mb-4 cursor-default group">
               <div className="w-full flex flex-col md:flex-row space-x-0 md:space-x-2">
-                <div className="flex items-center gap-2 text-foreground w-[100px] tabular-nums font-medium shrink-0 transition-colors">
+                <div className="flex items-center gap-4 text-foreground w-[124px] tabular-nums font-medium shrink-0 transition-colors">
                   <Image
                     src={agent.iconPath}
                     alt={`${agent.name} logo`}
