@@ -62,7 +62,7 @@ export default function Agent({ params }) {
           {agent.name}
         </h1>
         {agent.comingSoon && (
-          <span className="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-neutral-100 text-foreground dark:bg-neutral-800 border border-neutral-200 dark:border-neutral-700">
+          <span className="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-secondary text-secondary-foreground border border-border">
             Coming Soon
           </span>
         )}
