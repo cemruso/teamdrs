@@ -11,15 +11,15 @@ import { baseUrl } from "./sitemap";
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: {
-    default: "Next.js Portfolio Starter",
-    template: "%s | Untethered Labs",
+    default: "Untethered AI Labs",
+    template: "%s | Untethered AI Labs",
   },
-  description: "Untethered Labs",
+  description: "We build disruptive AI solutions that are not tethered to the status quo.",
   openGraph: {
-    title: "Untethered Labs",
-    description: "Untethered Labs",
+    title: "Untethered AI Labs",
+    description: "We build disruptive AI solutions that are not tethered to the status quo.",
     url: baseUrl,
-    siteName: "Untethered Labs",
+    siteName: "Untethered AI Labs",
     locale: "en_US",
     type: "website",
   },

@@ -1,13 +1,15 @@
-import { BlogPosts } from "app/components/posts";
+import { Agents } from "app/components/agents";
 import { Logo } from "app/components/logo";
 
 export default function Page() {
   return (
     <section>
-      <Logo className="w-6 h-6 mb-4" />
-      <h1 className="mb-8 text-2xl font-semibold tracking-tighter">
-        Untethered AI Labs
-      </h1>
+      <div className="flex items-center gap-2 mb-8">
+        <Logo className="w-5 h-5" />
+        <h1 className="text-2xl font-semibold tracking-tighter">
+          Untethered AI Labs
+        </h1>
+      </div>
       <p className="mb-4 text-muted-foreground">
         We build{" "}
         <span className="font-semibold text-foreground">
@@ -30,7 +32,7 @@ export default function Page() {
         in <span className="font-semibold text-foreground">fast sprints</span>.
       </p>
       <div className="my-8">
-        <BlogPosts />
+        <Agents />
       </div>
     </section>
   );

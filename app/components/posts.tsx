@@ -7,6 +7,7 @@ export function BlogPosts() {
   return (
     <div>
       {allBlogs
+        .filter((post) => post.metadata.hidden !== 'true')
         .sort((a, b) => {
           if (
             new Date(a.metadata.publishedAt) > new Date(b.metadata.publishedAt)

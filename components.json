@@ -4,7 +4,7 @@
   "rsc": true,
   "tsx": true,
   "tailwind": {
-    "config": "tailwind.config.js",
+    "config": "",
     "css": "app/global.css",
     "baseColor": "slate",
     "cssVariables": true,
@@ -15,4 +15,3 @@
     "utils": "@/lib/utils"
   }
 }
-
