@@ -4,6 +4,7 @@ import {
   HoverCardContent,
   HoverCardTrigger,
 } from "app/components/ui/hover-card";
+import Image from "next/image";
 
 export function Agents() {
   return (
@@ -13,9 +14,16 @@ export function Agents() {
           <HoverCardTrigger asChild>
             <div className="flex flex-col space-y-1 mb-4 cursor-default group">
               <div className="w-full flex flex-col md:flex-row space-x-0 md:space-x-2">
-                <p className="text-neutral-600 dark:text-neutral-400 w-[100px] tabular-nums font-medium shrink-0 group-hover:text-foreground transition-colors">
-                  {agent.name}
-                </p>
+                <div className="flex items-center gap-2 text-neutral-600 dark:text-neutral-400 w-[100px] tabular-nums font-medium shrink-0 group-hover:text-foreground transition-colors">
+                  <Image
+                    src={agent.iconPath}
+                    alt={`${agent.name} logo`}
+                    width={16}
+                    height={16}
+                    className="h-4 w-4"
+                  />
+                  <p>{agent.name}</p>
+                </div>
                 <div className="flex items-center gap-2">
                   <p className="text-neutral-900 dark:text-neutral-100 tracking-tight">
                     {agent.shortDescription}
@@ -36,11 +44,22 @@ export function Agents() {
             sideOffset={-200}
           >
             <div className="space-y-3">
-              <div className="flex items-center gap-2">
-                <agent.icon className="h-4 w-4 text-neutral-900 dark:text-neutral-100" />
-                <h4 className="font-semibold leading-none tracking-tight text-neutral-900 dark:text-neutral-100">
-                  {agent.name}
-                </h4>
+              <div className="space-y-1.5">
+                <div className="flex items-center gap-2">
+                  <Image
+                    src={agent.iconPath}
+                    alt={`${agent.name} logo`}
+                    width={16}
+                    height={16}
+                    className="h-4 w-4"
+                  />
+                  <h4 className="font-semibold leading-none tracking-tight text-neutral-900 dark:text-neutral-100">
+                    {agent.name}
+                  </h4>
+                </div>
+                <p className="text-sm font-medium text-neutral-600 dark:text-neutral-400">
+                  {agent.shortDescription}
+                </p>
               </div>
               <p className="text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed">
                 {agent.fullDescription}
