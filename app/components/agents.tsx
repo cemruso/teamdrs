@@ -14,22 +14,22 @@ export function Agents() {
           <HoverCardTrigger asChild>
             <div className="flex flex-col space-y-1 mb-4 cursor-default group">
               <div className="w-full flex flex-col md:flex-row space-x-0 md:space-x-2">
-                <div className="flex items-center gap-2 text-neutral-600 dark:text-neutral-400 w-[100px] tabular-nums font-medium shrink-0 group-hover:text-foreground transition-colors">
+                <div className="flex items-center gap-2 text-foreground w-[100px] tabular-nums font-medium shrink-0 transition-colors">
                   <Image
                     src={agent.iconPath}
                     alt={`${agent.name} logo`}
                     width={16}
                     height={16}
-                    className="h-4 w-4"
+                    className="h-4 w-4 grayscale brightness-50 group-hover:grayscale-0 group-hover:brightness-100 transition-all"
                   />
                   <p>{agent.name}</p>
                 </div>
                 <div className="flex items-center gap-2">
-                  <p className="text-neutral-900 dark:text-neutral-100 tracking-tight">
+                  <p className="text-foreground tracking-tight">
                     {agent.shortDescription}
                   </p>
                   {agent.comingSoon && (
-                    <span className="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-neutral-100 text-neutral-800 dark:bg-neutral-800 dark:text-neutral-200 border border-neutral-200 dark:border-neutral-700">
+                    <span className="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-neutral-100 text-foreground dark:bg-neutral-800 border border-neutral-200 dark:border-neutral-700">
                       Coming Soon
                     </span>
                   )}
@@ -44,33 +44,33 @@ export function Agents() {
             sideOffset={-200}
           >
             <div className="space-y-3">
-              <div className="space-y-1.5">
-                <div className="flex items-center gap-2">
+              <div className="space-y-3">
+                <div className="flex flex-col gap-4">
                   <Image
                     src={agent.iconPath}
                     alt={`${agent.name} logo`}
-                    width={16}
-                    height={16}
-                    className="h-4 w-4"
+                    width={20}
+                    height={20}
+                    className="h-5 w-5 mb-2"
                   />
-                  <h4 className="font-semibold leading-none tracking-tight text-neutral-900 dark:text-neutral-100">
+                  <h4 className="font-semibold leading-none tracking-tight text-foreground">
                     {agent.name}
                   </h4>
                 </div>
-                <p className="text-sm font-medium text-neutral-600 dark:text-neutral-400">
+                <p className="text-sm font-medium text-foreground">
                   {agent.shortDescription}
                 </p>
               </div>
-              <p className="text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed">
+              <p className="text-sm text-foreground leading-relaxed">
                 {agent.fullDescription}
               </p>
               <ul className="space-y-1.5 pt-1">
                 {agent.valueProps.map((prop) => (
                   <li
                     key={prop}
-                    className="text-sm text-neutral-900 dark:text-neutral-100 flex items-start gap-2"
+                    className="text-sm text-foreground flex items-start gap-2"
                   >
-                    <span className="block h-1 w-1 rounded-full bg-neutral-900 dark:bg-neutral-100 mt-2 shrink-0" />
+                    <span className="block h-1 w-1 rounded-full bg-foreground mt-2 shrink-0" />
                     {prop}
                   </li>
                 ))}
