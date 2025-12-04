@@ -58,7 +58,7 @@ export const agents: Agent[] = [
   {
     slug: "frontrow",
     name: "Frontrow",
-    shortDescription: "AI Native Outreach Agent",
+    shortDescription: "AI Outreach Agent",
     fullDescription:
       "Fill your pipeline on autopilot. Frontrow generates high-intent leads and initiates outreach, scaling your top-of-funnel operations without adding headcount.",
     iconPath: "/images/frontrow-logo.png",
@@ -73,9 +73,9 @@ export const agents: Agent[] = [
   {
     slug: "donna",
     name: "Donna",
-    shortDescription: "AI Receptionist & SDR",
+    shortDescription: "Autonomous Sales Agent ",
     fullDescription:
-      "The receptionist that never sleeps. Donna smartly routes calls and converts leads instantly, ensuring no opportunity slips through the cracks.",
+      "The sales agent that never sleeps. Donna smartly routes calls and converts leads instantly, ensuring no opportunity slips through the cracks.",
     iconPath: "/images/donna-logo.svg",
     valueProps: [
       "24/7 intelligent call routing",
