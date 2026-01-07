@@ -1,7 +1,7 @@
 import { getBlogPosts } from "app/blog/utils";
 import { apps } from "app/data/apps";
 
-export const baseUrl = "https://teamdrs.co";
+export const baseUrl = "https://teamdrs.ai";
 
 export default async function sitemap() {
   let blogs = getBlogPosts().map((post) => ({
