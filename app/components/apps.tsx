@@ -18,14 +18,16 @@ export function Apps() {
               className="flex flex-col space-y-1 mb-4 cursor-pointer group"
             >
               <div className="w-full flex flex-row justify-start space-x-0 md:space-x-2">
-                <div className="flex items-center gap-2 md:gap-5 text-foreground  w-[112px] md:w-[124px] tabular-nums font-medium shrink-0 transition-colors">
-                  <Image
-                    src={app.iconPath}
-                    alt={`${app.name} logo`}
-                    width={16}
-                    height={16}
-                    className="h-4 w-4 grayscale brightness-50 group-hover:grayscale-0 group-hover:brightness-100 transition-all"
-                  />
+                <div className="flex items-center gap-2 text-foreground w-[112px] md:w-[124px] tabular-nums font-medium shrink-0 transition-colors">
+                  <div className="p-0.5 shrink-0">
+                    <Image
+                      src={app.iconPath}
+                      alt={`${app.name} logo`}
+                      width={64}
+                      height={64}
+                      className="h-6 w-6"
+                    />
+                  </div>
                   <p>{app.name}</p>
                 </div>
                 <div className="flex items-center gap-2 w-full">
@@ -68,31 +70,6 @@ export function Apps() {
               <p className="text-sm text-foreground leading-relaxed">
                 {app.fullDescription}
               </p>
-              {app.metrics && (
-                <div className="flex gap-3 pt-1">
-                  {app.metrics.map((metric) => (
-                    <div key={metric.label} className="text-center">
-                      <p className="text-lg font-semibold text-foreground">
-                        {metric.value}
-                      </p>
-                      <p className="text-xs text-muted-foreground">
-                        {metric.label}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-              )}
-              <ul className="space-y-1.5 pt-1">
-                {app.valueProps.map((prop) => (
-                  <li
-                    key={prop}
-                    className="text-sm text-foreground flex items-start gap-2"
-                  >
-                    <span className="block h-1 w-1 rounded-full bg-foreground mt-2 shrink-0" />
-                    {prop}
-                  </li>
-                ))}
-              </ul>
             </div>
           </HoverCardContent>
         </HoverCard>

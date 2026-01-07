@@ -20,7 +20,7 @@ export const apps: App[] = [
     shortDescription: "AI-Powered Generative Media App",
     fullDescription:
       "Glow is an AI-powered generative media app at the intersection of fun and high utility. Users create, edit, and share multimedia content with trend-aligned AI packs and personalization features.",
-    iconPath: "/images/glow-logo.svg",
+    iconPath: "/images/glow-logo.jpeg",
     valueProps: [
       "Built For Trend Velocity — Rapidly ships trend-aligned content",
       "Taste-Led AI Creation — Editor-curated AI packs for quality",

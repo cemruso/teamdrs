@@ -96,17 +96,21 @@ export default function AppPage({ params }) {
           </div>
         )}
 
-        <h2 className="font-semibold text-xl mb-4 tracking-tight">
-          Key Features
-        </h2>
-        <ul className="space-y-2 mb-6">
-          {app.valueProps.map((prop) => (
-            <li key={prop} className="flex items-start gap-3">
-              <span className="block h-1.5 w-1.5 rounded-full bg-foreground mt-2 shrink-0" />
-              <span>{prop}</span>
-            </li>
-          ))}
-        </ul>
+        {app.valueProps.length > 0 && app.slug !== "glow" && (
+          <>
+            <h2 className="font-semibold text-xl mb-4 tracking-tight">
+              Key Features
+            </h2>
+            <ul className="space-y-2 mb-6">
+              {app.valueProps.map((prop) => (
+                <li key={prop} className="flex items-start gap-3">
+                  <span className="block h-1.5 w-1.5 rounded-full bg-foreground mt-2 shrink-0" />
+                  <span>{prop}</span>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
       </article>
     </section>
   );
