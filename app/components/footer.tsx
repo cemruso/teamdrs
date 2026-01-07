@@ -39,10 +39,10 @@ export default function Footer() {
           <a
             className="flex items-center transition-all hover:text-neutral-800 dark:hover:text-neutral-100"
             rel="noopener noreferrer"
-            href="/agents"
+            href="/apps"
           >
             <ArrowUpRight className="size-4" />
-            <p className="ml-2 h-7">Agents</p>
+            <p className="ml-2 h-7">Apps</p>
           </a>
         </li>
         {mounted && (
@@ -67,7 +67,7 @@ export default function Footer() {
         )}
       </ul>
       <p className="mt-8 text-neutral-600 dark:text-neutral-300">
-        © {new Date().getFullYear()} Untethered AI Labs
+        © {new Date().getFullYear()} DRS App Studio
       </p>
     </footer>
   );

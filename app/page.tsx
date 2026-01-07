@@ -1,4 +1,4 @@
-import { Agents } from "app/components/agents";
+import { Apps } from "app/components/apps";
 import { Logo } from "app/components/logo";
 
 export default function Page() {
@@ -7,32 +7,29 @@ export default function Page() {
       <div className="flex items-center gap-2 mb-8">
         <Logo className="w-5 h-5" />
         <h1 className="text-2xl font-semibold tracking-tighter">
-          Untethered Labs
+          DRS App Studio
         </h1>
       </div>
       <p className="mb-4 text-muted-foreground">
-        We build{" "}
+        DRS is a Turkish{" "}
         <span className="font-semibold text-foreground">
-          disruptive AI solutions
-        </span>{" "}
-        that are{" "}
-        <span className="font-semibold text-foreground">not tethered</span> to
-        the <span className="font-semibold text-foreground">status quo</span>.
-        We enable companies to keep up with the cutting edge by flexibly
-        building and implementing{" "}
-        <span className="font-semibold text-foreground">
-          AI native solutions
+          AI-native consumer mobile app studio
         </span>
-        . We focus on{" "}
-        <span className="font-semibold text-foreground">KPIs and outcomes</span>{" "}
-        above everything else, delivering{" "}
+        , named after Formula 1's most powerful overtaking system. Founded by
+        seasoned experts from{" "}
         <span className="font-semibold text-foreground">
-          zero-touch implementations
+          Alictus, xAI, P&G, and Kolektif House
+        </span>
+        , we combine{" "}
+        <span className="font-semibold text-foreground">
+          deep product mastery
         </span>{" "}
-        in <span className="font-semibold text-foreground">fast sprints</span>.
+        with{" "}
+        <span className="font-semibold text-foreground">rapid execution</span>{" "}
+        to capitalize on the surge in AI consumer applications.
       </p>
       <div className="my-8">
-        <Agents />
+        <Apps />
       </div>
     </section>
   );

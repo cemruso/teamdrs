@@ -3,53 +3,64 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "We build AI solutions that aren't tethered to the status quo. We enable companies to keep up with the cutting edge by flexibly building and implementing AI-native solutions.",
+    "DRS is a Turkish AI-native consumer mobile app studio, combining deep product mastery with rapid execution to capitalize on the surge in AI consumer applications.",
 };
 
 export default function AboutPage() {
   return (
     <section>
       <h1 className="font-semibold text-2xl tracking-tighter mb-8">
-        About Untethered Labs
+        About Team DRS
       </h1>
       <article className="prose">
         <p className="text-lg">
-          We build AI solutions that create real business impact—fast.
+          DRS is building a global success story from Turkey—combining deep
+          product mastery with rapid execution.
         </p>
 
-        <h2>Our Edge</h2>
+        <h2>Market Opportunity</h2>
         <p>
-          We're <strong>not tethered</strong> to existing products, legacy
-          approaches, or static solutions. AI moves too fast to get locked in.
-          We help companies stay at the cutting edge by building and
-          implementing AI-native solutions with speed and flexibility.
+          The timing for AI consumer apps has never been better. Non-gaming
+          mobile apps are experiencing <strong>20–27% year-over-year</strong>{" "}
+          revenue growth, significantly outperforming the gaming sector. The era
+          of cheap customer acquisition is over—winning today requires{" "}
+          <strong>deep product mastery</strong>. AI consumer applications are
+          becoming the dominant growth engine.
         </p>
 
-        <h2>Our Approach</h2>
+        <h2>Our Operating Ethos</h2>
         <p>
-          We focus on <strong>KPIs and outcomes</strong> above everything else.
+          <strong>Speed of Execution</strong> — Team assembled in September,
+          Glow launched in October, 60% one-month ROAS achieved by December—all
+          within four months.
         </p>
-        <p>Our process is designed for speed and impact:</p>
-        <ol>
+        <p>
+          <strong>Monetization-First Architecture</strong> — Strong in-app
+          purchase mechanics, multiple subscription strategies, and credit-based
+          economies designed from day one.
+        </p>
+        <p>
+          <strong>Data-Driven Optimization</strong> — Obsessive A/B testing of
+          pricing, onboarding, paywalls, offers, and content execution to
+          identify the highest-performing variants, fast.
+        </p>
+
+        <h2>Leadership</h2>
+        <ul>
           <li>
-            <strong>Engage & Diagnose</strong> — We analyze the value chain to
-            find the biggest opportunity gaps.
+            <strong>Osman Elsöz</strong> — Co-Founder, CEO. Ex-Alictus VP of
+            Data & BI with $100M+ exit experience. Ex-P&G. Founder of Sapiens.
           </li>
           <li>
-            <strong>KPI Uplift</strong> — We identify where AI can create the
-            most significant measurable improvement.
+            <strong>Talha Alver</strong> — Co-Founder, Growth. Ex-Alictus VP of
+            Marketing. 500M+ installs, $100M+ revenue & UA. Ex-xAI, Ex-P&G.
           </li>
           <li>
-            <strong>Fast Implementation</strong> — We ship solutions in
-            extremely fast sprints.
+            <strong>Ahmet Onur</strong> — Founding Partner. CEO of Kolektif
+            House, leading a 230-person team with $35M ARR profitable business.
           </li>
-          <li>
-            <strong>Zero-Touch</strong> — Delivered with minimal involvement
-            required from your team.
-          </li>
-        </ol>
+        </ul>
       </article>
     </section>
   );
 }
-

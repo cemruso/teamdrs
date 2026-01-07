@@ -12,17 +12,17 @@ import { ThemeProvider } from "./components/theme-provider";
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: {
-    default: "Untethered AI Labs",
-    template: "%s | Untethered AI Labs",
+    default: "DRS App Studio",
+    template: "%s | DRS App Studio",
   },
   description:
-    "We build disruptive AI solutions that are not tethered to the status quo.",
+    "Turkish AI-native consumer mobile app studio. Deep product mastery meets rapid execution.",
   openGraph: {
-    title: "Untethered AI Labs",
+    title: "DRS App Studio",
     description:
-      "We build disruptive AI solutions that are not tethered to the status quo.",
+      "Turkish AI-native consumer mobile app studio. Deep product mastery meets rapid execution.",
     url: baseUrl,
-    siteName: "Untethered AI Labs",
+    siteName: "DRS App Studio",
     locale: "en_US",
     type: "website",
   },
